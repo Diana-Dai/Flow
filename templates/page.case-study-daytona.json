@@ -98,6 +98,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "3",
             "title": "+25%",
@@ -106,7 +113,13 @@
             "content": "<p><strong>前年同期比 増加</strong></p><p>来店数や購買率をデータで把握し、店舗ごとの改善点を確認しながら対策を進めることで、導入店舗の売上向上につながりました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_zKkNdD": {
@@ -120,6 +133,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "3",
             "title": "+6.3%",
@@ -128,7 +148,13 @@
             "content": "<p><strong>来店人数増加</strong></p><p>Flowにより、これまで手動計測や推定に頼っていた来店数を正確に把握。店頭施策や売場改善の効果を確認しやすくなりました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_gkLzy8": {
@@ -142,6 +168,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "3",
             "title": "+5.3pt",
@@ -150,7 +183,13 @@
             "content": "<p><strong>19.9%から25.2%へ改善</strong></p><p>来店数と売上データを組み合わせることで、売上課題が来店数にあるのか、購買率にあるのかを判断しやすくなりました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_er7th9": {
@@ -164,6 +203,13 @@
             "background_color": "#f1f5ef",
             "text_color": "#1a1a1a",
             "border_color": "#a0b842",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "1",
             "title": "",
@@ -172,7 +218,13 @@
             "content": "<p><strong>注記：</strong>上記はデイトナ様における導入・運用結果です。成果は店舗環境、運用方法、市場条件、データ活用の定着度により異なります。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         }
       },
@@ -189,6 +241,10 @@
       ],
       "name": "Multi-column",
       "settings": {
+        "bottom_button_text": "",
+        "bottom_button_url": "",
+        "bottom_button_background": "#172033",
+        "bottom_button_text_color": "#ffffff",
         "full_width": true,
         "stack_on_mobile": true,
         "gap": "small",
@@ -200,7 +256,9 @@
         "background_gradient": "",
         "text_color": "",
         "subheading_background_color": "",
-        "subheading_text_color": ""
+        "subheading_text_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "multi_column_TV4htr": {
@@ -217,6 +275,13 @@
             "background_color": "#f2f2f2",
             "text_color": "#11243e",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -225,7 +290,13 @@
             "content": "<h3>事業モデル</h3><ul><li>FREAK’S STOREを中心とした複数ブランド展開</li><li>ファッション・ライフスタイル領域での事業展開</li><li>実店舗を中心とした顧客接点</li><li>店舗スタッフによる接客・売場づくりを重視</li></ul>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_MxxBAU": {
@@ -239,6 +310,13 @@
             "background_color": "#a0b842",
             "text_color": "#ffffff",
             "border_color": "",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -247,7 +325,13 @@
             "content": "<h3>なぜ可視化が重要だったのか</h3><p>売上結果だけでは、改善すべきポイントが来店数にあるのか、購買率にあるのか、店頭施策にあるのかを判断しきれません。<br/>デイトナ様では、営業計数を重視する文化がすでにあったからこそ、来店数・店前通行量・購買率をつなげて把握することが、より具体的な売上対策と人材育成につながりました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         }
       },
@@ -257,6 +341,10 @@
       ],
       "name": "Multi-column",
       "settings": {
+        "bottom_button_text": "",
+        "bottom_button_url": "",
+        "bottom_button_background": "#172033",
+        "bottom_button_text_color": "#ffffff",
         "full_width": true,
         "stack_on_mobile": false,
         "gap": "medium",
@@ -268,7 +356,9 @@
         "background_gradient": "",
         "text_color": "",
         "subheading_background_color": "",
-        "subheading_text_color": ""
+        "subheading_text_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "multi_column_qin4Pg": {
@@ -285,6 +375,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -293,7 +390,13 @@
             "content": "<h4>正確な来店数を把握しにくい</h4><p>来店数は店舗スタッフによる手動計測や、売上からの逆算に頼る部分がありました。特に大型店では手動計測の負担が大きく、日々の店舗運営に活用できる精度で把握することが難しい状況でした。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_ity9Ac": {
@@ -307,6 +410,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -315,7 +425,13 @@
             "content": "<h4>店前通行量を把握しにくい</h4><p>店舗前を通る人数が見えないため、来店数の増減が商業施設全体の人流によるものなのか、自店の店頭施策によるものなのかを判断しにくい状態でした。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_DM9ThQ": {
@@ -329,6 +445,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -337,7 +460,13 @@
             "content": "<h4>店頭施策を検証しにくい</h4><p>声出し、ファサード、店頭展示などの来店促進施策は行われていましたが、効果をデータで確認する仕組みがなく、売上結果やスタッフの肌感覚に頼る部分がありました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_9PEAUU": {
@@ -351,6 +480,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -359,7 +495,13 @@
             "content": "<h4>購買率の要因を把握しにくい</h4><p>売上や買上者数は確認できても、その母数となる来店数が正確でなければ、課題が来店数にあるのか、購買率にあるのかを判断しにくくなります。改善すべきポイントを明確にするには、来店前後のデータをつなげる必要がありました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_PADbQH": {
@@ -373,6 +515,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -381,7 +530,13 @@
             "content": "<h4>スタッフが根拠を持って動きにくい</h4><p>店舗スタッフは日々の売上予算に対する責任感を持っていましたが、手元にあるデータが限られていたため、次に何を改善すべきかを判断しにくい場面がありました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_jQjKrF": {
@@ -395,6 +550,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -403,7 +565,13 @@
             "content": "<h4>改善サイクルに時間がかかる</h4><p>売上結果を見てから振り返るだけでは、週の途中で施策を変える判断が遅れます。店舗状況を早く把握し、必要に応じて対策を見直すためのデータが必要でした。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         }
       },
@@ -417,6 +585,10 @@
       ],
       "name": "Multi-column",
       "settings": {
+        "bottom_button_text": "",
+        "bottom_button_url": "",
+        "bottom_button_background": "#172033",
+        "bottom_button_text_color": "#ffffff",
         "full_width": true,
         "stack_on_mobile": false,
         "gap": "medium",
@@ -428,7 +600,9 @@
         "background_gradient": "",
         "text_color": "",
         "subheading_background_color": "",
-        "subheading_text_color": ""
+        "subheading_text_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "multi_column_PBB8dw": {
@@ -445,6 +619,13 @@
             "background_color": "#f9fafb",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -453,7 +634,13 @@
             "content": "<h5>コストと運用価値のバランス</h5><p>来店数計測の自動化は以前から検討されていましたが、導入コストが課題でした。Flowは、必要な店舗データを取得しながら、実運用に合うコストバランスが評価されました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_T6XWXH": {
@@ -467,6 +654,13 @@
             "background_color": "#f9fafb",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -475,7 +669,13 @@
             "content": "<h5>レポート画面の見やすさ</h5><p>店舗データは、取得するだけでは活用につながりません。Flowは、来店数や売上に関わるデータを確認しやすく、店舗側でも理解しやすい画面設計が導入判断のポイントになりました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_UKaPVf": {
@@ -489,6 +689,13 @@
             "background_color": "#f9fafb",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -497,7 +704,13 @@
             "content": "<h5>来店数の自動計測</h5><p>店舗スタッフによる手動計測や売上からの逆算では、正確な来店数を把握しにくい課題がありました。Flowにより、来店数を自動で把握できることが導入目的のひとつでした。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_4werVM": {
@@ -512,6 +725,13 @@
             "background_color": "#f9fafb",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "3",
             "title": "",
@@ -520,7 +740,13 @@
             "content": "<h5>店舗施策の検証に使える</h5><p>Flowは、来店数だけでなく店前通行量や購買率と組み合わせて確認できるため、店頭施策や売場改善の効果を検証しやすくなります。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_phFqrT": {
@@ -534,6 +760,13 @@
             "background_color": "#f9fafb",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -542,7 +775,13 @@
             "content": "<h5>売上対策につながるデータ</h5><p>来店数と売上データを組み合わせることで、売上課題が来店数にあるのか、購買率にあるのかを判断しやすくなります。店舗ごとの改善点を具体化できる点も評価されました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_8Fhh3H": {
@@ -557,6 +796,13 @@
             "background_color": "#f9fafb",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "3",
             "title": "",
@@ -565,7 +811,13 @@
             "content": "<h5>人材育成への活用可能性</h5><p>導入後、Flowは単なる人流計測ツールではなく、店舗スタッフがデータを見て考え、対策を立てるための教育材料としても活用されるようになりました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         }
       },
@@ -584,6 +836,10 @@
       ],
       "name": "Multi-column",
       "settings": {
+        "bottom_button_text": "",
+        "bottom_button_url": "",
+        "bottom_button_background": "#172033",
+        "bottom_button_text_color": "#ffffff",
         "full_width": true,
         "stack_on_mobile": false,
         "gap": "medium",
@@ -595,7 +851,9 @@
         "background_gradient": "",
         "text_color": "",
         "subheading_background_color": "",
-        "subheading_text_color": ""
+        "subheading_text_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "multi_column_bJtgmc": {
@@ -612,6 +870,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#a0b842",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -620,7 +885,13 @@
             "content": "<h5>高精度3D来店計測</h5><p>店舗入口に設置した高精度3Dセンサーにより、来店数を自動計測。手動カウントや売上からの逆算に頼らず、店舗ごとの来店状況を正確に把握できるようにしました。</p><p>✅ 来店状況を正確に把握</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_r96Tt7": {
@@ -634,6 +905,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#a0b842",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -642,7 +920,13 @@
             "content": "<h5>店前通行量・来店率分析</h5><p>店頭に設置したカメラで店舗前の通行量を計測し、来店数との関係から来店率を算出。商業施設全体の人流と、自店への入店状況を比較できるようにしました。</p><p>✅ 店頭施策の効果を検証</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_KQtcVQ": {
@@ -656,6 +940,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#a0b842",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -664,7 +955,13 @@
             "content": "<h5>来店属性の把握</h5><p>入口で取得した来店データから、性別や年代などの来店属性を把握。店舗ごとの顧客傾向を理解し、売場施策の検討に活用できるようにしました。</p><p>✅ 顧客傾向を売場改善に活用</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_jHGFzb": {
@@ -678,6 +975,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#a0b842",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -686,7 +990,13 @@
             "content": "<h5>POSデータ連携</h5><p>売上データと来店データを連携し、購買率や売上変化の背景を分析。売上課題が来店数にあるのか、購買率にあるのかを判断しやすくしました。</p><p>✅ 売上課題の要因を分析</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_KeN4HJ": {
@@ -700,6 +1010,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#a0b842",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -708,7 +1025,13 @@
             "content": "<h5>ダッシュボード・レポート</h5><p>Flowのダッシュボードやレポートにより、店舗データを確認しやすい形で可視化。店舗スタッフ、エリアマネージャー、本部が同じデータをもとに状況を確認できるようにしました。</p><p>✅ 同じデータで店舗状況を共有</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_kGDkaE": {
@@ -722,6 +1045,13 @@
             "background_color": "#ffffff",
             "text_color": "",
             "border_color": "#a0b842",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -730,7 +1060,13 @@
             "content": "<h5>活用トレーニング・運用支援</h5><p>導入後すぐに店舗改善へ活用できるよう、データの見方や改善ポイントの考え方を支援。店舗スタッフがデータをもとに対策を立て、実行できる運用づくりをサポートしました。</p><p>✅ データを改善行動に定着</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         }
       },
@@ -745,6 +1081,10 @@
       "custom_css": [],
       "name": "Multi-column",
       "settings": {
+        "bottom_button_text": "",
+        "bottom_button_url": "",
+        "bottom_button_background": "#172033",
+        "bottom_button_text_color": "#ffffff",
         "full_width": true,
         "stack_on_mobile": false,
         "gap": "medium",
@@ -756,7 +1096,9 @@
         "background_gradient": "",
         "text_color": "",
         "subheading_background_color": "",
-        "subheading_text_color": ""
+        "subheading_text_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "multi_column_TbzGnm": {
@@ -773,6 +1115,13 @@
             "background_color": "#3e4650",
             "text_color": "",
             "border_color": "#696969",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "1",
             "title": "",
@@ -781,7 +1130,13 @@
             "content": "<h5>週次会議で店舗データを確認</h5><p>Flow運用担当者、導入店舗スタッフ、エリアマネージャーが毎週会議を実施。売上改善のポイントが来店数にあるのか、買い上げ率にあるのかをデータから確認し、店舗ごとの対策を検討しました。</p><p>✅ データをもとに改善点を明確化</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_YXkcqb": {
@@ -795,6 +1150,13 @@
             "background_color": "#3e4650",
             "text_color": "",
             "border_color": "#696969",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "1",
             "title": "",
@@ -803,7 +1165,13 @@
             "content": "<h5>週の途中で対策を見直し</h5><p>従来は週単位で振り返ることが多かった店舗施策も、Flowのデータにより、週の途中で状況を確認し、必要に応じて対策を柔軟に変更できるようになりました。</p><p>✅ 改善サイクルを高速化</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_CtDYAK": {
@@ -817,6 +1185,13 @@
             "background_color": "#3e4650",
             "text_color": "",
             "border_color": "#696969",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "1",
             "title": "",
@@ -825,7 +1200,13 @@
             "content": "<h5>店頭施策の効果を検証</h5><p>店前通行量と来店数を確認することで、声出し、ファサード、店頭展示などの施策が来店につながっているかを検証しやすくなりました。</p><p>✅ 感覚ではなくデータで判断</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_Wgc6iW": {
@@ -839,6 +1220,13 @@
             "background_color": "#3e4650",
             "text_color": "",
             "border_color": "#696969",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "1",
             "title": "",
@@ -847,7 +1235,13 @@
             "content": "<h5>売上課題の要因を把握</h5><p>売上が伸び悩んだときに、課題が来店数にあるのか、買い上げ率にあるのかを切り分けやすくなりました。店舗ごとに次の改善アクションを考えやすくなりました。</p><p>✅ 次に取るべき行動を判断</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_RKiW9c": {
@@ -861,6 +1255,13 @@
             "background_color": "#3e4650",
             "text_color": "",
             "border_color": "#696969",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "1",
             "title": "",
@@ -869,7 +1270,13 @@
             "content": "<h5>スタッフの考える力を育成</h5><p>データを分析し、対策を立て、実行し、結果を検証する流れが、スタッフの考える力と実行力を高める機会になりました。Flowは、店舗スタッフの成長を支えるツールとしても活用されました。</p><p>✅ データを使える人材を育成</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         }
       },
@@ -888,6 +1295,10 @@
       ],
       "name": "Multi-column",
       "settings": {
+        "bottom_button_text": "",
+        "bottom_button_url": "",
+        "bottom_button_background": "#172033",
+        "bottom_button_text_color": "#ffffff",
         "full_width": true,
         "stack_on_mobile": false,
         "gap": "small",
@@ -899,7 +1310,9 @@
         "background_gradient": "",
         "text_color": "#ffffff",
         "subheading_background_color": "",
-        "subheading_text_color": ""
+        "subheading_text_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "178003042955718f5f": {
@@ -1136,6 +1549,13 @@
             "background_color": "#f9fafb",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "3",
             "title": "",
@@ -1144,7 +1564,13 @@
             "content": "<h5><strong>根拠ある行動が増えた</strong></h5><p>これまで感覚で行っていた施策も、来店数や売上データを確認しながら判断できるようになりました。店舗スタッフが納得感を持って行動しやすくなりました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_LLqU6x": {
@@ -1158,6 +1584,13 @@
             "background_color": "#f9fafb",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "3",
             "title": "",
@@ -1166,7 +1599,13 @@
             "content": "<h5><strong>店舗の前向きな意識変化</strong></h5><p>売上未達の日でも、来店数を見ることで「あと何人に接客すればよいか」という具体的な行動目標に変換できるようになりました。データが店舗の不安を減らし、前向きな行動につながりました。</p><h2></h2>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_UaKx78": {
@@ -1180,6 +1619,13 @@
             "background_color": "#f9fafb",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "3",
             "title": "",
@@ -1188,7 +1634,13 @@
             "content": "<h5><strong>改善サイクルが速くなった</strong></h5><p>Flowのデータをもとに、週次会議で状況を確認し、必要に応じて週の途中でも対策を見直せるようになりました。振り返りだけでなく、次の行動につなげやすくなりました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_Vmc6kG": {
@@ -1202,6 +1654,13 @@
             "background_color": "#f9fafb",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "3",
             "title": "",
@@ -1210,7 +1669,13 @@
             "content": "<h5><strong>店舗内の連携が進んだ</strong></h5><p>メンズ・レディスなど売場ごとに分かれていた視点も、店舗全体のデータを見ることで相互理解が進みました。売場を越えて協力しやすい体制づくりにもつながりました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_trQR3h": {
@@ -1224,6 +1689,13 @@
             "background_color": "#f9fafb",
             "text_color": "",
             "border_color": "#f2f2f2",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "3",
             "title": "",
@@ -1232,7 +1704,13 @@
             "content": "<h5><strong>データ活用が人材育成に貢献</strong></h5><p>データを分析し、対策を立て、実行し、結果を確認する流れが、スタッフの考える力と実行力を高める機会になりました。データを活用できる人材の育成にもつながっています。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_LkGEYj": {
@@ -1246,6 +1724,13 @@
             "background_color": "#f9fafb",
             "text_color": "",
             "border_color": "#f9fafb",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "3",
             "title": "",
@@ -1254,7 +1739,13 @@
             "content": "<h5><strong>部門間の会話が具体化</strong></h5><p>Flowのデータを共通の判断材料として使うことで、店舗スタッフ、エリアマネージャー、運用担当者が同じ前提で改善点を話し合いやすくなりました。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         }
       },
@@ -1268,6 +1759,10 @@
       ],
       "name": "Multi-column",
       "settings": {
+        "bottom_button_text": "",
+        "bottom_button_url": "",
+        "bottom_button_background": "#172033",
+        "bottom_button_text_color": "#ffffff",
         "full_width": true,
         "stack_on_mobile": false,
         "gap": "medium",
@@ -1279,7 +1774,9 @@
         "background_gradient": "",
         "text_color": "",
         "subheading_background_color": "",
-        "subheading_text_color": ""
+        "subheading_text_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "multi_column_ykywta": {
@@ -1296,6 +1793,13 @@
             "background_color": "#f9fafb",
             "text_color": "#11243e",
             "border_color": "#a0b842",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -1304,7 +1808,13 @@
             "content": "<h5>店舗展開の継続</h5><p>初期導入店舗での成果を踏まえ、デイトナ様はFlowの展開拡大方針を公表されています。導入は、新店オープンや店舗改装のタイミングに合わせて段階的に進められています。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_zGNUAp": {
@@ -1318,6 +1828,13 @@
             "background_color": "#ffffff",
             "text_color": "#11243e",
             "border_color": "#a0b842",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -1326,7 +1843,13 @@
             "content": "<h5>売上対策への活用</h5><p>来店数、店前通行量、買い上げ率を組み合わせることで、店舗ごとの改善ポイントをより具体的に把握。売上改善に向けた対策検討に活用されています。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_Vx6gWn": {
@@ -1340,6 +1863,13 @@
             "background_color": "#f9fafb",
             "text_color": "#11243e",
             "border_color": "#a0b842",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -1348,7 +1878,13 @@
             "content": "<h5>人材育成への活用</h5><p>データを見て、考え、対策を立て、結果を検証する流れが、店舗スタッフの成長機会になっています。Flowは、データを使える人材を育てるための材料としても活用されています。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_XQiyjf": {
@@ -1362,6 +1898,13 @@
             "background_color": "#ffffff",
             "text_color": "#11243e",
             "border_color": "#a0b842",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "2",
             "title": "",
@@ -1370,7 +1913,13 @@
             "content": "<h5>店舗間の学びの共有</h5><p>店舗ごとの状況を共通のデータで確認することで、うまくいった施策や改善ポイントを他店舗にも展開しやすくなります。店舗単位の学びを、組織全体の運用改善につなげる土台になります。</p>",
             "link_url": "",
             "link_text": "",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         }
       },
@@ -1387,6 +1936,10 @@
       ],
       "name": "Multi-column",
       "settings": {
+        "bottom_button_text": "",
+        "bottom_button_url": "",
+        "bottom_button_background": "#172033",
+        "bottom_button_text_color": "#ffffff",
         "full_width": true,
         "stack_on_mobile": false,
         "gap": "medium",
@@ -1398,7 +1951,9 @@
         "background_gradient": "",
         "text_color": "",
         "subheading_background_color": "",
-        "subheading_text_color": ""
+        "subheading_text_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "rich_text_6VmVgb": {
@@ -1451,13 +2006,13 @@
             "style_1": "fill",
             "size_1": "xl",
             "text_1": "無料デモを予約する →",
-            "url_1": "#",
+            "url_1": "shopify://pages/contact",
             "background_1": "#a0b842",
             "text_color_1": "#ffffff",
             "style_2": "fill",
             "size_2": "xl",
             "text_2": "プラットフォームを見る →",
-            "url_2": "#",
+            "url_2": "https://flow-solutions.com/pages/store-performance-platform",
             "background_2": "#ffffff",
             "text_color_2": "#11243e"
           }
@@ -1496,6 +2051,13 @@
             "background_color": "",
             "text_color": "",
             "border_color": "#f9fafb",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "3",
             "title": "高精度店内計測",
@@ -1504,7 +2066,13 @@
             "content": "<p>高精度な来店計測と顧客行動分析。</p>",
             "link_url": "",
             "link_text": "詳しく見る →",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_jzqLHt": {
@@ -1519,6 +2087,13 @@
             "background_color": "",
             "text_color": "",
             "border_color": "#f9fafb",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "3",
             "title": "FIDA分析基盤",
@@ -1527,7 +2102,13 @@
             "content": "<p>来店・売上・人員配置を統合分析。</p>",
             "link_url": "#",
             "link_text": "詳しく見る →",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         },
         "item_rn7myV": {
@@ -1542,6 +2123,13 @@
             "background_color": "",
             "text_color": "",
             "border_color": "#f9fafb",
+            "card_padding": 0,
+            "button_background": "",
+            "button_text_color": "",
+            "button_font_size": 0,
+            "heading_font_size": 0,
+            "subheading_font_size": 0,
+            "content_font_size": 0,
             "show_controls": false,
             "column_size": "3",
             "title": "現場意思決定実行支援",
@@ -1550,7 +2138,13 @@
             "content": "<p>現場実行につながる推奨アクション。</p><h3></h3>",
             "link_url": "#",
             "link_text": "詳しく見る →",
-            "link_style": "link"
+            "link_style": "link",
+            "button_background_2": "",
+            "button_text_color_2": "",
+            "button_font_size_2": 0,
+            "link_url_2": "",
+            "link_text_2": "",
+            "link_style_2": "button"
           }
         }
       },
@@ -1565,6 +2159,10 @@
       ],
       "name": "Multi-column",
       "settings": {
+        "bottom_button_text": "",
+        "bottom_button_url": "",
+        "bottom_button_background": "#172033",
+        "bottom_button_text_color": "#ffffff",
         "full_width": true,
         "stack_on_mobile": false,
         "gap": "medium",
@@ -1576,7 +2174,9 @@
         "background_gradient": "",
         "text_color": "",
         "subheading_background_color": "",
-        "subheading_text_color": ""
+        "subheading_text_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     }
   },
